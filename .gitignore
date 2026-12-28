@@ -1,0 +1,32 @@
+
+# Secrets and keys
+*.pem
+*.ppk
+*.key
+.env
+.env.*
+!.env.example
+.aws/
+*credentials*
+*accessKeys*.csv
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+*.tfplan
+tfplan
+crash.log
+
+# Build output and junk
+cdk.out/
+.aws-sam/
+node_modules/
+__pycache__/
+.venv/
+*.zip
+*.log
+.DS_Store
+Thumbs.db
